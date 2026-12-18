@@ -1,0 +1,41 @@
+// DM Environment file for textgame.dme.
+// All manual changes should be made outside the BEGIN_ and END_ blocks.
+// New source code should be placed in .dm files: choose File/New --> Code File.
+
+// BEGIN_INTERNALS
+// END_INTERNALS
+// BEGIN_FILE_DIR
+#define FILE_DIR .
+// END_FILE_DIR
+
+// BEGIN_PREFERENCES
+// END_PREFERENCES
+
+// BEGIN_INCLUDE
+#include "_defines.dm"
+#include "bumped.dm"
+#include "cars.dm"
+#include "client.dm"
+#include "colours.dm"
+#include "cutscene.dm"
+#include "help.dm"
+#include "images.dm"
+#include "info.dm"
+#include "itemscrn.dm"
+#include "login.dm"
+#include "messages.dm"
+#include "mobs.dm"
+#include "npcbarry.dm"
+#include "npchell.dm"
+#include "npcs.dm"
+#include "objects.dm"
+#include "player.dm"
+#include "saving.dm"
+#include "turfs.dm"
+#include "barry.dmp"
+#include "barry2.dmp"
+#include "hell.dmp"
+#include "intro.dmp"
+#include "scrcover.dmp"
+// END_INCLUDE
+

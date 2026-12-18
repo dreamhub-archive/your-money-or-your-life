@@ -1,0 +1,95 @@
+"a" = (/turf/wall/opaque,/area)
+"b" = (/turf/grass,/area)
+"c" = (/turf/fence{opacity = 1},/area)
+"d" = (/turf/door,/area)
+"e" = (/turf/floor/carpet,/area)
+"f" = (/turf/floor/concrete,/area)
+"g" = (/obj/item/ladder,/turf/floor/concrete,/area)
+"h" = (/obj/message/block{msg = "I don't think Edna would like me going through her house."},/turf/floor/carpet,/area)
+"i" = (/turf/fittings/counter,/area)
+"j" = (/turf/fittings/fridge,/area)
+"k" = (/turf/fittings/cupboard,/area)
+"l" = (/turf/floor/tiled,/area)
+"m" = (/obj/message{msg = "Cars! Now that's what I'm talking about! Pity I can't drive."},/turf/door,/area)
+"n" = (/turf/fittings/oven,/area)
+"o" = (/turf/washing_machine,/area)
+"p" = (/mob/car/black,/turf/floor/concrete,/area)
+"q" = (/mob/car/red,/turf/floor/concrete,/area)
+"r" = (/turf/floor/carpet/stairs,/area)
+"s" = (/mob/npc/wife,/turf/floor/tiled,/area)
+"t" = (/obj/message/block{msg = "Can't be bothered going up there. What's the point?"},/turf/floor/carpet,/area)
+"u" = (/turf/garage_door,/area)
+"v" = (/turf/floor/carpet{text = "<font bgcolor=#66667F color=#003300>_"; density = 1},/area)
+"w" = (/turf/hedge,/area)
+"x" = (/turf/fence,/area)
+"y" = (/turf/floor/carpet/couch{text = "<font bgcolor=#336666 color=#003300>I"; density = 1},/area)
+"z" = (/obj/world/TV_remote,/turf/floor/carpet/couch,/area)
+"A" = (/turf/floor/carpet/couch{tag = "stage2"},/area)
+"B" = (/turf/floor/carpet{text = "<font bgcolor=#66667F color=#003300>I"; density = 1},/area)
+"C" = (/obj/fittings/chair_w,/turf/floor/carpet,/area)
+"D" = (/turf/fittings/counter/brown,/area)
+"E" = (/obj/fittings/chair_e,/turf/floor/carpet,/area)
+"F" = (/obj/world/TV{lazyTV = 1},/turf/floor/carpet,/area)
+"G" = (/obj/tree/leaves,/turf/grass,/area)
+"H" = (/obj/tree/trunk,/turf/grass,/area)
+"I" = (/obj/tree/leaves,/obj/tree/leaves,/turf/grass,/area)
+"J" = (/obj/tree/leaves,/turf/floor/concrete,/area)
+"K" = (/obj/tree/leaves,/mob/npc/cat{layer = 15},/turf/grass,/area)
+"L" = (/mob/npc/Edna,/turf/floor/concrete,/area)
+"M" = (/turf/road,/area)
+"N" = (/obj/message/block{msg = "There's nothing interesting on that side of the road either."},/turf/road,/area)
+"O" = (/turf/road/lines_h,/area)
+"P" = (/obj/tree/leaves,/turf/road,/area)
+
+(1,1,1) = {"
+aaaaaaaaaaabbaaaaaaaaaaaaaaaaaaacccccccccccccccccccccccccccccccbbbbbbbbbbbb
+aaaaaaaaaaabbaaaaaaaaaaaaaaaaaaacbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcbbbbbbbbbbbb
+aaaaaaaaaaabbaaaaaaaaaaaaaaaaaaacbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcbbbbbbbbbbbb
+aaaaaaaaaaabbaaaaaaaaaaaaaaaaaaacbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcbbbbbbbbbbbb
+aaaaaaaaaaabbaaaaddaaaaaaaaaaaaacbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcbbbbbbbbbbbb
+aaaaaaaaaaabbaaaaeeaaaafffffffgacbbbbbbbaaaaaaaaaaaaaabbbbbbbbcbbbbbbbbbbbb
+aaaaaaaaaaabbaaaahhaaaaffffffffacbbbbbbbaiiiijiikalkiabbbbbbbbcbbbbbbbbbbbb
+aaaaaaaaaaabbaaaaeeeeemffffffffacbbaaaaaanllllllldlloabbbbbbbbcbbbbbbbbbbbb
+aaaaaaaaaaabbaaaaeeaaaafpfffqffacbbarrreaillsllllalliabbbbbbbbcbbbbbbbbbbbb
+aaaaaaaaaaabbaaaaeeaaaaffffffffacbbarrreaillllllladaaabbbbbbbbcbbbbbbbbbbbb
+aaaaaaaaaaabbaaaaeeaaaaffffffffacbbaaattailllllllabbbbbbbbbbbbcbbbbbbbbbbbb
+aaaaaaaaaaabbaaaaeeaaaaffffffffacbbaeeeedlllllllkabbbbbbbbbbbbcbbbbbbbbbbbb
+aaaaaaaaaaabbaaaaeeaaaaffffffffacbbaeaaaaaaaaallaabbbbbbbbbbbbcbbbbbbbbbbbb
+aaaaaaaaaaabbaaaaddaaaauuuaauuuacbbaeaevvvveaeeeeabbbbbbbbbbbbcbbbbbbbbbbbb
+aaaaaaaaaaabbwbbbbbbbbbfffbbfffwxbbaeaeyzABeaeCDEabbbbbbbbbbbbcbbbbbbbbbbbb
+aaaaaaaaaaabbwbbbbbbbbbfffbbfffwxbbaeaeeeeeeeeCDEabbbbbbbbbbbbcbbbbbbbbbbbb
+aadaaauuuaabbwbbbbbbbbbfffbbfffwxbbaeaeeeeeeaeCDEabbbbbbbbbbbbcbbbbbbbbbbbb
+bbbbbbfffbbbbwbbbbbbbbbfffbbfffwxbbaeeeeeFeeaeeeeabbbbbbbbbbbbcbbbbbbbbbbbb
+bbbbbbfffbbbbwbbbbbbbbbfffbbfffwxbbadaaaaaaaaaaaaabbbbbbbbbbbbcbbbbbbbbbbbb
+bbbbbbfffbbbbwbbbGGbbbbfffbbfffwxbbbbbbbbbbbbbbbbbbbbbbbbbbbbbcbbbbbbbbbbbb
+bbbbbbfffbbbbwbbGGGbbbbfffbbfffwxbbbbbbbbfffbbbbbbbbbbbbbbbbbbcbbbbbbbbbbbb
+bbbbbbfffbbbbwbbGGGbbbbfffbbfffwxbbbbbbbbfffbbbbbbbbbbbbbbbbbbcbbbbbbbbbbbb
+bbbbbbfffbbbbwbbbHbbbbbfffbbfffwxbbbbbbbbfffbbbbbbbbbbbbbbbbbbcbbbbbbbbbbbb
+bbbbbbfffbbbbwbbbbbbGGbfffbbfffwxbbbbbbbbfffbbbbbbbbbbbbbbbbbbcbbbbbbbbbbbb
+bbbbbbfffGGGGwbbbbbbIGGfffbbfffwxbbbbbbbbfffbbbbbbbbbbbbbbbbbbcbbbbbbbbbbbb
+bbbbbbffJGGGGwbbbbbGGKGfffbbfffwxbbbbbbbbfffbbbbbbbbbbbbbbbbbbcbbbbbbbbbbbb
+bbbbbbffJGGGGwbbbbbGGGGfLfbbfffwxbbbbbbbbfffbbbbbbbbbbbbbbbbbbcbbbbbbbbbbbb
+bbbbbbfffGGGbwbbbbbbGGGfffbbfffwxbbbbbbbbfffbbbbbbbbbbbbbbbbbbcbbbbbbbbbbbb
+bbbbbbfffbHbbwbbbbbbbHbfffbbfffbbbbbbbbbbfffbbbbbbbbbbbbbbbbbbcbbbbbbbbbbbb
+bbbbbbfffbbbbwbbbbbbbbbfffbbfffbbbbbbbbbbfffbbbbbbbbbbbbbbbbbbcbbbbbbbbbbbb
+bbbbbbfffbbbbwbbbbbbbbbfffbbfffbbbbbbbbbbfffbbbbbbbbbbbbbbbbbbcbbbbbbbbbbbb
+MMMMMMMMMMMMMNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNMMMMMMMMMMMM
+MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM
+OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM
+MMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM
+MMMMMMMMMMMMMMMMMMMMPPMPPPMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMMM
+bbbbbbbbbbbbbbbbbbbGGGGGGGGbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbGGGGGHGGGbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbGGGbbGGGbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbHbbbbHbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+"}

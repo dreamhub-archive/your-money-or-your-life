@@ -1,0 +1,260 @@
+"aa" = (/turf/road/lines_h,/area)
+"ab" = (/turf/road,/area)
+"ac" = (/obj/message/block{msg = "I'd rather not get run over, thanks."},/turf/road,/area)
+"ad" = (/turf/road/lines,/area)
+"ae" = (/turf/floor/concrete,/area)
+"af" = (/turf/fence,/area)
+"ag" = (/turf/wall/opaque,/area)
+"ah" = (/obj/fittings/storeshelves/e,/turf/floor/tiled,/area)
+"ai" = (/obj/fittings/storeshelves/s,/turf/floor/tiled,/area)
+"aj" = (/obj/fittings/storeshelves/w,/turf/wall/opaque,/area)
+"ak" = (/obj/fittings/storeshelves/e,/turf/floor/carpet,/area)
+"al" = (/obj/fittings/clothing_rack,/turf/floor/carpet,/area)
+"am" = (/turf/floor/carpet,/area)
+"an" = (/turf/floor/carpet{text = "<font bgcolor=#66667F>F"},/area)
+"ao" = (/turf/floor/carpet{text = "<font bgcolor=#66667F>I"},/area)
+"ap" = (/turf/floor/carpet{text = "<font bgcolor=#66667F>T"},/area)
+"aq" = (/turf/floor/carpet{text = "<font bgcolor=#66667F>N"},/area)
+"ar" = (/turf/floor/carpet{text = "<font bgcolor=#66667F>G"},/area)
+"as" = (/obj/fittings/storeshelves/w/nopath,/turf/floor/carpet,/area)
+"at" = (/mob/npc/shopper,/turf/floor/tiled,/area)
+"au" = (/turf/floor/tiled,/area)
+"av" = (/obj/fittings/storeshelves/e/nopath,/turf/floor/carpet,/area)
+"aw" = (/turf/floor/carpet{text = "<font bgcolor=#66667F>R"},/area)
+"ax" = (/turf/floor/carpet{text = "<font bgcolor=#66667F>O"},/area)
+"ay" = (/turf/floor/carpet{text = "<font bgcolor=#66667F>M"},/area)
+"az" = (/turf/floor/carpet{text = "<font bgcolor=#66667F>S"},/area)
+"aA" = (/mob/car/purple,/turf/road,/area)
+"aB" = (/turf/road/lines/white,/area)
+"aC" = (/mob/car/green,/turf/road,/area)
+"aD" = (/mob/car/cyan,/turf/road,/area)
+"aE" = (/mob/car/black,/turf/road,/area)
+"aF" = (/mob/car/yellow,/turf/road,/area)
+"aG" = (/turf/grass,/area)
+"aH" = (/obj/fittings/storeshelves/w,/turf/floor/tiled,/area)
+"aI" = (/mob/npc/shopper,/turf/floor/carpet,/area)
+"aJ" = (/turf/door,/area)
+"aK" = (/obj/fittings/chair_w,/turf/floor/carpet,/area)
+"aL" = (/obj/fittings/chair_e,/turf/floor/carpet,/area)
+"aM" = (/obj/fittings/storeshelves/s,/turf/floor/carpet,/area)
+"aN" = (/obj/fittings/storeshelves/s/nopath,/turf/floor/carpet,/area)
+"aO" = (/obj/fittings/storeshelves/w,/turf/floor/carpet,/area)
+"aP" = (/turf/fittings/counter/brown,/area)
+"aQ" = (/mob/car/orange,/turf/road,/area)
+"aR" = (/mob/car/blue,/turf/road,/area)
+"aS" = (/mob/npc/checkout,/turf/floor/carpet,/area)
+"aT" = (/turf/wall{text = "P"},/area)
+"aU" = (/turf/wall{text = "A"},/area)
+"aV" = (/turf/wall{text = "Y"},/area)
+"aW" = (/turf/wall{text = "H"},/area)
+"aX" = (/turf/wall{text = "E"},/area)
+"aY" = (/turf/wall{text = "R"},/area)
+"aZ" = (/turf/floor/concrete{text = "<font bgcolor=#666666>P"},/area)
+"ba" = (/turf/wall/opaque{text = "H"},/area)
+"bb" = (/turf/floor/concrete{text = "<font bgcolor=#666666>A"},/area)
+"bc" = (/turf/floor/concrete{text = "<font bgcolor=#666666>H"},/area)
+"bd" = (/turf/wall/opaque{text = "I"},/area)
+"be" = (/turf/floor/concrete{text = "<font bgcolor=#666666>Y"},/area)
+"bf" = (/obj/world/pay_parking_machine,/turf/floor/concrete,/area)
+"bg" = (/turf/floor/concrete{text = "<font bgcolor=#666666>E"},/area)
+"bh" = (/turf/wall/opaque{text = "G"},/area)
+"bi" = (/turf/floor/carpet,/area/slidingdoortrigger)
+"bj" = (/turf/floor/concrete{text = "<font bgcolor=#666666>R"},/area)
+"bk" = (/turf/fittings/counter,/area)
+"bl" = (/turf/largewindow,/area/slidingdoortrigger)
+"bm" = (/turf/slidingdoor,/area/slidingdoortrigger)
+"bn" = (/turf/wall/opaque{text = "M"},/area)
+"bo" = (/turf/floor/tiled,/area/slidingdoortrigger)
+"bp" = (/obj/tree/leaves,/turf/grass,/area)
+"bq" = (/turf/wall/opaque{text = "A"},/area)
+"br" = (/turf/largewindow,/area)
+"bs" = (/mob/npc/checkout,/turf/floor/tiled,/area)
+"bt" = (/turf/wall/opaque{text = "R"},/area)
+"bu" = (/obj/tree/trunk,/turf/grass,/area)
+"bv" = (/turf/wall/opaque{text = "T"},/area)
+"bw" = (/turf/wall{text = "D"},/area)
+"bx" = (/turf/wall{text = "W"},/area)
+"by" = (/mob/car/red,/turf/road,/area)
+"bz" = (/turf/floor/tiled{text = "<font bgcolor=#999999 color=#FFFFFF>C"},/area)
+"bA" = (/turf/floor/tiled{text = "<font bgcolor=#999999 color=#FFFFFF>L"},/area)
+"bB" = (/turf/floor/tiled{text = "<font bgcolor=#999999 color=#FFFFFF>O"},/area)
+"bC" = (/turf/floor/tiled{text = "<font bgcolor=#999999 color=#FFFFFF>T"},/area)
+"bD" = (/turf/floor/tiled{text = "<font bgcolor=#999999 color=#FFFFFF>H"},/area)
+"bE" = (/turf/floor/tiled{text = "<font bgcolor=#999999 color=#FFFFFF>I"},/area)
+"bF" = (/turf/floor/tiled{text = "<font bgcolor=#999999 color=#FFFFFF>N"},/area)
+"bG" = (/turf/floor/tiled{text = "<font bgcolor=#999999 color=#FFFFFF>G"},/area)
+"bH" = (/obj/fittings/storeshelves/e{pixel_y = 0},/turf/floor/tiled,/area)
+"bI" = (/obj/tree/leaves,/turf/floor/concrete,/area)
+"bJ" = (/obj/message{convnpc = /mob/npc/worker},/turf/door,/area)
+"bK" = (/turf/floor/concrete{tag = "stage3"},/area)
+"bL" = (/obj/crates,/turf/floor/concrete,/area)
+"bM" = (/obj/fittings/chair_w,/turf/floor/tiled,/area)
+"bN" = (/obj/fittings/table,/turf/floor/tiled,/area)
+"bO" = (/obj/fittings/chair_e,/turf/floor/tiled,/area)
+"bP" = (/mob/npc/worker,/turf/floor/concrete,/area)
+"bQ" = (/turf/floor/concrete{tag = "stage3edna"},/area)
+"bR" = (/obj/world/trolley,/turf/floor/concrete,/area)
+"bS" = (/obj/message/itemcheck/crowbar_and_worker{itemtype = /obj/item/crowbar},/turf/floor/concrete,/area)
+"bT" = (/turf/wall{text = "I"},/area)
+"bU" = (/turf/wall{text = "C"},/area)
+"bV" = (/turf/wall{text = "F"},/area)
+"bW" = (/turf/wall{text = "N"},/area)
+"bX" = (/turf/wall{text = "O"},/area)
+"bY" = (/turf/wall{text = "L"},/area)
+"bZ" = (/mob/npc/cafe_owner,/turf/floor/tiled,/area)
+"ca" = (/obj/dirty_decorations/dirtpatch,/turf/floor/tiled,/area)
+"cb" = (/obj/potplant,/turf/floor/tiled,/area)
+"cc" = (/obj/clock/n1,/turf/fittings/counter,/area)
+"cd" = (/obj/clock/n2,/turf/fittings/counter,/area)
+"ce" = (/obj/clock/n3,/turf/fittings/counter,/area)
+"cf" = (/obj/clock/n4,/turf/fittings/counter,/area)
+"cg" = (/obj/clock/n5,/turf/fittings/counter,/area)
+"ch" = (/obj/item/crowbar{tag = ""},/turf/fittings/counter/brown{tag = "barry_crowbarloc"},/area)
+"ci" = (/turf/fittings/fridge,/area)
+"cj" = (/obj/message{msg = "Man, this kitchen is DIRTY!"},/turf/floor/tiled,/area)
+"ck" = (/obj/potplant,/turf/floor/tiled,/area/slidingdoortrigger)
+"cl" = (/turf/wall/opaque,/area/slidingdoortrigger)
+"cm" = (/turf/floor/concrete,/area/slidingdoortrigger)
+"cn" = (/turf/fittings/oven,/area)
+"co" = (/turf/road/crossing,/area)
+"cp" = (/turf/fittings/cupboard,/area)
+"cq" = (/turf/garage_door,/area)
+"cr" = (/obj/dirty_decorations/dirtpatch,/turf/floor/concrete,/area)
+"cs" = (/obj/dirty_decorations/dumpster,/turf/floor/concrete,/area)
+"ct" = (/obj/fittings/storeshelves/e/nopath,/turf/floor/tiled,/area)
+"cu" = (/obj/message/block{msg = "I'm not allowed back there."},/turf/door,/area)
+"cv" = (/obj/dirty_decorations/dirtpatch,/turf/road,/area)
+"cw" = (/obj/fittings/storeshelves/e,/mob/npc/shopper,/turf/floor/tiled,/area)
+"cx" = (/obj/dirty_decorations/dirtpatch,/obj/dirty_decorations/dumpster,/turf/floor/concrete,/area)
+"cy" = (/turf/wall/opaque{text = "L"},/area)
+"cz" = (/turf/wall/opaque{text = "O"},/area)
+"cA" = (/turf/wall{text = "-"},/area)
+"cB" = (/turf/wall{text = "M"},/area)
+"cC" = (/turf/wall{text = "T"},/area)
+"cD" = (/turf/floor/tiled{text = "<font bgcolor=#999999 color=#000000>O"},/area)
+"cE" = (/turf/floor/tiled{text = "<font bgcolor=#999999 color=#000000>I"},/area)
+"cF" = (/turf/wall/opaque{text = "D"},/area)
+"cG" = (/turf/floor/tiled{text = "<font bgcolor=#999999 color=#000000>U"},/area)
+"cH" = (/turf/floor/tiled{text = "<font bgcolor=#999999 color=#000000>N"},/area)
+"cI" = (/mob/npc/hairdresser,/turf/floor/tiled,/area)
+"cJ" = (/turf/floor/tiled{text = "<font bgcolor=#999999 color=#000000>T"},/area)
+"cK" = (/turf/wall/opaque{text = "C"},/area)
+"cL" = (/turf/hedge,/area)
+"cM" = (/turf/wall/opaque{text = "K"},/area)
+"cN" = (/turf/wall/opaque{text = "N"},/area)
+"cO" = (/obj/fittings/storeshelves/w{opacity = 0},/turf/floor/tiled,/area)
+"cP" = (/obj/fittings/storeshelves/e{opacity = 0},/turf/floor/tiled,/area)
+"cQ" = (/obj/potplant,/turf/fittings/counter/brown,/area)
+"cR" = (/obj/potplant,/turf/floor/carpet,/area)
+"cS" = (/turf/wall/opaque{text = "P"},/area)
+"cT" = (/turf/wall/opaque{text = "B"},/area)
+"cU" = (/turf/wall/opaque{text = "Y"},/area)
+"cV" = (/turf/wall/opaque{text = "E"},/area)
+"cW" = (/mob/npc/police_receptionist,/turf/floor/carpet,/area)
+"cX" = (/turf/road/crossing_h,/area)
+"cY" = (/mob/car/police/parked,/turf/road,/area)
+"cZ" = (/obj/dirty_decorations/dirtpatch,/turf/grass,/area)
+"da" = (/obj/message/block{msg = "No time to go wandering around in there. Getting a job isn't a walk in the park."},/turf/grass,/area)
+
+(1,1,1) = {"
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+abababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababab
+abababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababab
+abababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababab
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+abababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababab
+abababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababab
+abababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababab
+abababababababababacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac
+abadadabababadababacaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeababababadabababaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaf
+abadadabababadababacaeaeagagagagagagagagagagagagagagagagagagagagagagagagagagagagagagagagagagagagagagagagagagagagagagagagaeaeaeababababadabababaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaf
+abadadabababadababacaeaeagahaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiajagakalamalamamamanaoapapaoaqaramamamalasagaeaeaeababababadabababaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaf
+abadadabababadababacaeaeagahatauauauauauauauauauatauauauauauauauauauauauauatajagavamamamamamamamawaxaxayazamamamamamasagaeaeaeababababadabababaeaeaeaeaeabaAabaBaCabaBaDabaBaCabaBababaBaEabaBaFabaGaGaf
+abadadabababadababacaeaeagahauauaHahauaHahauaHahauaHahauaHahauaHahauaHahauauajagavalaIalamagagaJagaJagagaJagagamamalasagaeaeaeababababadabababaeaeaeaeaeabababaBababaBababaBababaBababaBababaBababaGaGaf
+abadadabababadababacaeaeagahauauaHahataHahauaHahauaHahauaHahauaHahauaHahauauajagakamamamamagaKamagamaLagamaLagamamamasagaeaeaeababababadabababaeaeaeaeaeabababaBababaBababaBababaBababaBababaBababaGaGaf
+abadadabababadababacaeaeagahauauaHahauaHahauaHahauaHahauaHahauaHahauaHahauauajagavalamalamagagagagagagagagagagamamalasagaeaeaeababababadabababaeaeaeaeaeabababaBababaBababaBababaBababaBababaBababaGaGaf
+abadadabababadababacaeaeagahauauaHahauaHahauaHahauaHahauaHahauaHahauaHahauauajagavamamamamaMaMaNaNaNaNaMaNaNaMamamaIaOagaeaeaeababababadabababaeaeaeaeaeabababababababababababababababababababababaGaGaf
+abadadabababadababacaeaeagahauauaHahauaHahauaHahauaHahauaHahauaHahauaHahauauajagakamamamamamamamamamamaIamamamamamamasagaeaeaeababababadabababaeaeaeaeaeabababababababababababababababababababababaGaGaf
+abadadabababadababacaeaeagahauauaHahauaHahauaHahauaHahauaHahataHahauaHahatauajagavamamaPamamamamamamamamalamamalamamaOagaeaeaeababababadabababababababababababababababababababababababababababababaGaGaf
+abadadabababadababacaeaeagahauauaHahauaHahauaHahauaHahauaHahauaHahauaHahauauajagavamamaPamamalamalamamamamamamamamamasagaeaeaeababababadabababababababababababaBaQabaBaEabaBaRabaBaCabaBababaBababaGaGaf
+abadadabababadababacaeaeagahauauaHahauaHahauaHahataHahauaHahauaHahauaHahauauajagavamaSaPamamalamalamamamamamamalamalasagaeaeaeababababadabababababababababababaBababaBababaBababaBababaBababaBababaGaGaf
+abadadabababadababacaeaeagahauauaHahauaHahauaHahauaHahauaHahauaHahauaHahauauajagavaPaPaPamamamamamamamaTaUaVamamamamasagaeaeaeababababadabababababababababababaBababaBababaBababaBababaBababaBababaGaGaf
+abadadabababadababacaeaeagahauauaHahauaHahauaHahauaHahauaHahauaHahauaHahauauajagakamamamamamamamaIamamaWaXaYaXamalamasagaeaeaeababababadabababaeaeaeaeaeabababaBababaBababaBababaBababaBababaBababaGaGaf
+abadadabababadababacaeaeagahauauaHahauaHahauaHahauaHahauaHahauaHahauaHahauauajagakalamamamalamamamamamaPaPaPaPamaIamaOagaeaeaeababababadabababaeaGaGaGaeabababaeaeaeaeaeaeaZaeaeaeaeaeaeaeaeabababaGaGaf
+abadadabababadababacaeaeagahauauaHahauaHahataHahauauauauauauauauauauauauauaubaagavamamamamamamamamamamaPaSamaPamalamasagaeaeaeababababadabababaeaGaGaGaeabababaBaRabaBaQabbbaebcabaEabaBaRabaBababaGaGaf
+abadadabababadababacaeaeagahauauaHahauaHahauaHahauauauatauauauauauauauauauaubdagakamamamalamalamamamamaPamamaPamamamasagaeaeaeababababadabababaeaGaGaGaeabababaBababaBababbebfbgabababaBababaBababaGaGaf
+abadadabababadababacaeaeagahauauauauauauauauauauauauauauauauauauauauauauauaubhagavamalamaIamambibibibiamamamaPamalamasagaeaeaeababababadabababaeaGaGaGaeabababaBababaBababaeaebjabababaBababaBababaGaGaf
+abadadabababadababacaeaeagahauaHahauaHahauaHahauaHahauagaubkauauaubkauauauaubaagakamamamamamamblbmbmblamamamaPamamamaOagaeaeaeababababadabababaeaGaGaGaeabababaBababaBababaeaebgabababaBababaBababaGaGaf
+abadadabababadababacaeaeagahataHahauaHahauaHahauaHahauagaubkauauaubkauauauaubnagavalamamamamamblboboblamamaIamamamamasagaeaeaeababababadabababaebpbpbpaeabababababababababababababababababababababaGaGaf
+abadadabababadababacaeaeagahauaHahauaHahauaHahauaHahauagaubkauauaubkauauauaubqagavamamamalamambrauaubramalamalamalamasagaeaeaeababababadabababaebpbpbpaeabababababababababababababababababababababaGaGaf
+abadadabababadababacaeaeagahauaHahauaHahauaHahauaHahauagbsbkauaubsbkauauauaubtagavamamamamamambrauaubramamamamamamamasagaeaeaeababababadabababaeaGbuaGaeabababababababababababababababababababababaGaGaf
+abadadabababadababacaeaeagahauaHahauaHahauaHahauaHahauagaubkauauaubkauauauaubvagbrbrbrbraWaUaYbwauaubxaXaUaYbrbrbrbrbragaeaeaeababababadabababaeaGaGaGaeabaCabaBaEabaBbyabaBaRabaBaRabaBaCabaBbyabaGaGaf
+abadadabababadababacaeaeagahauaHahauaHahauaHahauaHahauagbkbkauaubkbkauauauauauauauauauauaubzbAbBbCbDbEbFbGauauauauauauagaeaeaeababababadabababaeaGaGaGaeabababaBababaBababaBababaBababaBababaBababaGaGaf
+abadadabababadababacaeaeagahauaHahauaHahauaHahauaHbHauagauauauauauauauauauauauauauauauauauauauauauauauauauauauauauauauagaeaeaeababababadabababaeaGaGaGaeabababaBababaBababaBababaBababaBababaBababaGaGaf
+abadadabababadababacaeaeagahauauauauauauauauauauauauauagauauauauauauauauauauauauauauauauauauauauauauauauauauauauauauauagaeaeaeababababadabababaeaeaeaeaeabababaBababaBababaBababaBababaBababaBababaGaGaf
+abadadabababadababacaeaeagahauauauauauauauauauatauauauagauauauauauauauauauauauauauauauauauauauauauauauauauauauauauauauagaeaeaeababababadabababaeaeaeaeaeaeaeaeaeaeaeaebIbIaeaeaeaeaebIbIbIaebIbIaeaGaGaf
+abadadabababadababacaeaeagagagagagbJagagagagagagagagagagagauauauauauauauauauauauauauauauauauauauauauauauauauauauauauauagaeaeaeababababadabababaeaGaGaGaGaGaGbKaeaeaGbpbpbpaGbpbpaGaGbpbpbpaGbpbpbpaGaGaf
+abadadabababadababacaeaeagbLbLbLaeaebLbLbLbLbLbLbLbLbLbLagauaubMbNbObMbNbOauauauauauauauauauauauauauauauauauauauauauauagaeaeaeababababadabababaeaGaGaGbpbpaGaeaeaeaGbpbpbpaGbpbpbpaGbpbpbpaGbpbpbpaGaGaf
+abadadabababadababacaeaeagbLbLbLbPaeaeaeaeaeaeaeaeaeaeaeagauauauauauauauauauauauauauauauauauauauauauauauauauauauauauauagaeaeaeababababadabababaeaGaGbpbpbpaGaebQaeaGaGbuaGaGaGbuaGaGaGbuaGaGaGbuaGaGaGaf
+abadadabababadababacaeaeagbLbLbLbRbSbLbLbLbLbLbLbLbLbLbLagbkbkbkbkbkbkaubMbNbOauauauauauauauauauaubkbkbkbkbkauauauauauagaeaeaeababababadabababaeaGaGaGbuaGaGaeaeaeaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGaf
+abadadabababadababacaeaeagbLbLbLaeaebLbLbLbLbLbLbLbLbLbLagauauauauaubkauauauaubMbNbOauauauauauauauauauaubTbkauauauauauagaeaeaeababababadabababaeaGbpbpaGaGaGaeaeaeagagagagagagagagagagagagagagagagagagag
+abadadabababadababacaeaeagaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeagbUaUbVaXaubkbMbNbOauauauauauauauauauauaubkauaubWbkauauauauauagaeaeaeababababadabababaebpbpbpbpaGaGaeaeaeagaiaiaiaiaiaiaiaiaiaiaiaiaiaiaiajauau
+abadadabababadababacaeaeagbLbLbLaeaebLbLbLbLaebLbLbLbLbLagaWbXbYaUbZbkauauauauauauauauauauauauauaubkauaubVbkauauauauauagaeaeaeababababadabababaebpbpbpbpbpaGaeaeaeagahauauauatauauauauauauauauauauajcaau
+abadadabababadababacaeaeagbLbLbLaeaebLbLbLbLaebLbLbLbLbLagcbauaucbaubkaubMbNbOauauauauauauauauauaubkauaubXbkauauauauauagaeaeaeababababadabababaeaGbpbpbpaGaGaeaeaeagahauauaiaiaiaiaiaiaiaiaiaiaiauajauau
+abadadabababadababacaeaeagaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeagauauauauaubkcbauauauauauauauauauauauauaucccdcecfcgauauauauauagaeaeaeababababadabababaeaGaGbuaGaGaGaeaeaeagahauauauauauauauauatauauauauauajauau
+abadadabababadababacaeaeagaeaeaeaeaeaeaeaPchaebLbLbLbLbLagcicjagagaubkbMbNbOaubMbNbOauauauauauauauauauauauauauauauauauagaeaeaeababababadabababaeaGaGaGaGaGaGaeaeaeagauauauaiaiaiaiaiaiaiaiaiaiaiauajauau
+abadadabababadababacaeaeagaeaeaeaeaeaeaeaeaeaebLbLbLbLbLagbkaucaagaubkauauauauauauauauauauauauauauauauauauauauauaucbckclcmaeaeababababababababaeaGaGaGaGaGaGaeaecmclboauauauauauauauauauauauauauauajauca
+abadadabababadababacaeaeagaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeagcncacaagaubkauauauauauauauauauauauauauauauauauauauauauauaubobmcmaeaecocococococococoaeaeaeaeaeaeaeaeaecmbmboauauaiaiaiaiaiaiaiaiaiaiaiauajauau
+abadadabababadababacaeaeagaeaeaeaeaeaeaeaeaeaebLbLbLbLbLagbkcacaagaubkauauauauauauauauauauauauauauauauauauauauauauaubobmcmaeaecocococococococoaeaeaeaeaeaeaeaeaecmbmboauauauauauauauauauauatauauauajauau
+abadadabababadababacaeaeagaeaeaeaeaeaeaeaeaeaebLbLbLbLbLagbkcpcpagauauauauauauauauauauauauauauauauauauauauauauauaucbckclcmaeaeababababababababaeaGaGaGaGaGaGaeaecmclboauauauauauaiaiaiaiaiaiaiaiauajauca
+abadadabababadababacaeaeagagcqcqcqcqcqcqcqcqcqcqagagagagagagagagagagagauauauauauauauauauauauauauauauauauauauauauauauauagaeaeaeababababadabababaeaGaGaGaGaGaGaeaeaeagbkaubkauauauauauauauauauauauauajcaau
+abadadabababadababacaeaeaecraeaeaecraeaeaeaeaeaeaeaeaeaeaeaeaeaecsagagauauauauauauauauauauauauauauauauauboboboauauauauagaeaeaeababababadabababaeaGaGbpbpaGaGaeaeaeagctaubkauauauauauaHahaHahaHahauajauau
+abadadabababadababacaeaeaeaeaeaeaeaeaeaeaecraeaecraeaeaeaeaecraecsagagauauauauauauauauauauauagagbrbrbrbrblbmblbrbrbrbragaeaeaeababababadabababaeaGbpbpbpbpaGaeaeaeagctbsbkauauauauauaHahaHahaHahaucuauau
+abadadabababadababacaeaecvabababababababababababcvababaeaeaeaeaecsagagauauauauauauauauauauauagagcbaucbauboboboaucbaucbagaeaeaeababababadabababaeaGbpbpbpbpbpaeaeaeagctaubkauauauauauaHcwaHahaHahauajauau
+abadadabababadababacaeaeabababababababababababababababaeaeaeaecrcxagagcyczcAcBaUaYcCaubkaubkagagauauauauauauauauauauauagaeaeaeababababadabababaeaGbpbpbpbpbpaeaeaeagctaubkauauauauauaHahaHahaHahatajauau
+abadadabababadababacaeaeabababababababababababababababaecraeaeaecsagagagbkauauauaubkcDbkcEbkagagauauaubkbkbkbkbkauauauagaeaeaeababababadabababaeaGaGbpbpbpaGaeaeaeagctaubkauauauauauaHahaHahaHahauajauau
+abadadabababadababacaeaeababababababababababababcvababaeaeaeaeaecscFagagbkauauaubsbkcGbkcHbkagagauauaubkaucIaubkauauauagaeaeaeababababadabababaeaGaGaGbuaGaGaeaeaeagctaubkauauauauauauauauauauauauajauca
+abadadabababadababacaeaeabababcvababcvababababababababaeaeaeaeaecsczagagauauauauaubkcJbkaubkagagauauauauauauauauauauauagaeaeaeababababadabababaeaGaGaGaGaGaGaeaeaeagagagagagagagagagagagagagagagagagagag
+abadadabababadababacaeaeababababcvabababababcvababababaeaeaeaeaeaecKagagauauauauauauauauauauagagauauauauauauauauauauauagaeaeaeababababadabababaeaGaGaGaGaGaGaeaeaeaecLcraecscscsaeaeaeaeaecraeaeaecraeae
+abadadabababadababacaeaeabababababababababababababababaeaeaeaeaeaecMagahauauauauauauauauauauaHagauauauauauauauauauauauagaeaeaeababababadabababaeaeaeaeaeaeaeaeaeaeaecLaecraeaeaecraeaeaeaeaeaeaeaeaeaeae
+abadadabababadababacaeaeababababababababcvababababababaeaeaeaecraebdagahauaiaiaiaiaiaiaiaiataHagbkauauauauauauauauaubkagaeaeaeababababadabababaeagagagagagagagagagagagagagagagagagagagagagagagagagagagag
+abadadabababadababacaeaeabababababababababababababababaeaeaeaeaeaecNagahauauauauauauauauauauaHagbkaubOauaucOcPauaubMbkagaeaeaeababababadabababaeagamamamamcQamamcRagamamamamamamamamamamamamamamamamamam
+abadadabababadababacaeaeabababcvabababababababababababaecraeaeaeaebhagahauaiaiaiaiaiaiaiaiauaHagbkauauauaucOcPauauaubkagaeaeaeababababadabababaecSamaKamamaPamamamagamamamamamamamamamamamamamamamamamam
+abadadabababadababacaeaeababababababcvababababababababaeaeaeaeaeaeagagahatauauauauauauauauauaHagbkauauauaucOcPauauaubkagaeaeaeababababadabababaeczamaKamamaPamamamagamamamamamamamamamamamamamamamamamam
+abadadabababadababacaeaeabababababababababababcvabababaeaeaeaeaeaecTagahauaiaiaiaiaiaiauauauaHagbkaubOauaucOcPaubMaubkagaeaeaeababababadabababaecyamaKamamaPamamamaJamamamamamamamamamamamamamamamamamam
+abadadabababadababacaeaeabababcvabababababababababababaeaecraeaeaebqagahauauauauauauauagcuagagagbkauauauauauauauauaubkagaeaeaeababababadabababaebdamaKamamaPamamamagamamamamamamamamamamamamamamamamamam
+abadadabababadababacaeaeabababababababababababababababaeaeaeaeaeaecUagahauaiaiaiaiaiaiagauauagagauauauauauauauauauauauagaeaeaeababababadabababaecKamamamamaPamamamagamamamamamamamamamamamamamamamamamam
+abadadabababadababacaeaeabababababcvabababababababababaeaeaeaeaeaeagagahauauauauauauauagauauagagauauauauauauauauauauauagaeaeaeababababadabababaecVamamamamaPamamamagamamamamamamamamamamamamamamamamamam
+abadadabababadababacaeaeabababababababababababababababaeaeaeaeaeaeagagahcaaiaiaiaiaiaiagauauagagagagagagagagagagagcuagagaeaeaeababababadabababaeagcRamamamaPcWamamagamamamamamamamamamamamamamamamamamam
+abadadabababadababacaeaeabababababababababababababababaeaeaeaeaeaeagagahauauauaucaauauagauauagauauauauauauauauauauauauagaeaeaeababababadabababcmclbiamamamaPaPaPaPagamamamamamamamamamamamamamamamamamam
+abadadabababadababacaeaeaeaeaeaeaeaeaeaeababababaeaeaeaeaeaeaeaeaeagagaiaiaiaiaiaiaiaiagauauagauauauauauauauauauauauauagaeaeaeababababadabababcmbmbiamamamamamamcRagamamamamamamamamamamamamamamamamamam
+abadadabababadababacaecraeaeaeaeaeaeaeaeababababaeaeaeaeaeaeaeaeaeagagagagagagagagagagagagagagagagagagagagagagagagagagagaeaeaeababababadabababcmbmbiamamamamamamamcuamamamamamamamamamamamamamamamamamam
+abadadabababadababacaeaeaeaeaecraeaeaeaeababababaeaeaeaeaeaecraeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeababababadabababcmclbiamamamamamamamagamamamamamamamamamamamamamamamamamam
+abadadabababadababacaecrcraeaeaeaeaeaeaeababababaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeababababadabababaeagcRambibibibiamamagamamamamamamamamamamamamamamamamamam
+abadadabababadababaccraecraeaeaeaeaeaeaeababababaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeababababadabababaeagagagclbmbmclagagagagagagagagcuagagagagagagagagcqcqcqag
+abadadabababadababacababababababababababababababababababababababababababababababababcXcXcXababababababababababababababababababababababababababaeaeaeaecmcmcmcmaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaf
+abadadabababadababacababababababababababababababababababababababababababababababababcXcXcXababababababababababababababababababababababababababababababaeaeaeabcYabaBababaBcYabaBcYabaBcYabaBcYabaBababaf
+abadadabababadababacababababababababababababababababababababababababababababababababcXcXcXabababababababababababababababababababababababababababababababaeaeabababaBababaBababaBababaBababaBababaBababaf
+abadadabababadababacaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaabcXcXcXabaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaababababababababababababababaeabababaBababaBababaBababaBababaBababaBababaf
+abadadabababadababacababababababababababababababababababababababababababababababababcXcXcXababababababababababababababababababababababababababababababababaeabababaBababaBababaBababaBababaBababaBababaf
+abadadabababadababacababababababababababababababababababababababababababababababababcXcXcXababababababababababababababababababababababababababababababababababababababababababababababababababababababaf
+abadadabababadababacababababababababababababababababababababababababababababababababcXcXcXababababababababababababababababababababababababababababababababababababababababababababababababababcvabababaf
+abadadabababadababacababababababababababababababababababababababababababababababababcXcXcXababababababababababababababababababababababababababababababababababababababababababababababababababababababaf
+abadadabababadababaccZaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGbpbpbpaGaGaGaGaGaGaGaGbpbpbpaGbpbpbpaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGabababababababababcvabababababababcvabababababababababaf
+abadadabababadababacaGcZaGaGaGaGaGcZaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGbpbpbpbpbpaGaGaGaGaGaGbpbpbpbpbpbpbpbpbpaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGabababababababababababababababababababababababababababaf
+abadadabababadababacaGaGaGcZaGaGaGcZaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGbpbpbpbpbpaGaGaGaGaGaGbpbpbpbpbpbpbpbpbpaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGcYababaBcYabaBababaBcYabaBababaBcYabaBcYabaBcYabaBcYabaf
+abadadabababadababacaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGbpbpbpaGaGaGaGaGaGaGaGbpbpbpbpbpbpbpaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGabababaBababaBababaBababaBababaBababaBababaBababaBababaf
+abadadabababadababacaGaGcZaGaGcZaGaGaGcZaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGbuaGaGaGaGaGaGaGaGaGaGbubpbpbpbuaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGabababaBababaBababaBababaBababaBababaBababaBababaBababaf
+abadadabababadababacaGcZaGaGaGaGcZaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGbuaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGaGabababaBababaBababaBababaBababaBababaBababaBababaBababaf
+abadadabababadababaccLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLdadadadadadacLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcL
+abadadabababadabababcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLaGaGaGaGaGaGcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcL
+abadadabababadabababcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLaGaGaGaGaGaGcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcL
+abadadabababadabababcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLaGaGaGaGaGaGcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcL
+abadadabababadabababcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLaGaGaGaGaGaGcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcL
+abadadabababadabababcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLaGaGaGaGaGaGcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcL
+abadadabababadabababcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLaGaGaGaGaGaGcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcL
+abadadabababadabababcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLaGaGaGaGaGaGcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcL
+abadadabababadabababcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLaGaGaGaGaGaGcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcL
+abadadabababadabababcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLaGaGaGaGaGaGcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcLcL
+"}

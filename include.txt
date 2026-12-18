@@ -1,0 +1,3 @@
+Deadron.Test version=3
+Deadron.TextHandling version=5
+Deadron.Geography version=2
