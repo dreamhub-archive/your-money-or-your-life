@@ -19,7 +19,7 @@ Its art is supplied as loose image files rather than compiled icon sheets.
 | **Contents** | 20 source files · 5 maps |
 
 **Browse it with sprite previews and in-page file viewing:**
-https://archive.atomixentertainment.org/your-money-or-your-life
+https://atomixentertainment.org/your-money-or-your-life
 
 Part of a [93-project archive of publicly released BYOND / Dream Maker game source](https://github.com/dreamhub-archive), preserved so it stays available.
 
